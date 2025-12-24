@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Fun Dyeing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+        }
+
+        h1 {
+            color: #e91e63;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 40px;
+        }
+
+        .category {
+            margin-bottom: 40px;
+        }
+
+        .category-title {
+            color: #c2185b;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            border-left: 4px solid #e91e63;
+            padding-left: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .category-icon {
+            font-size: 1.2em;
+            margin-right: 10px;
+        }
+
+        .faq-item {
+            background: #fafafa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 3px solid #e91e63;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            background: #f5f5f5;
+            box-shadow: 0 2px 10px rgba(233, 30, 99, 0.1);
+            transform: translateX(5px);
+        }
+
+        .question {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #ad1457;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .q-icon {
+            color: #e91e63;
+            margin-right: 10px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .answer {
+            color: #555;
+            padding-left: 30px;
+            line-height: 1.8;
+        }
+
+        .answer ul, .answer ol {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .answer li {
+            margin-bottom: 8px;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #fff9c4 0%, #ffecb3 100%);
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .tip-box strong {
+            color: #f57c00;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #e1f5fe 0%, #e8f5e9 100%);
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .contact-box h3 {
+            color: #c2185b;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .contact-box p {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #f0f0f0;
+            color: #999;
+            font-size: 0.9em;
+        }
+
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #d32f2f;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .category-title {
+                font-size: 1.5em;
+            }
+
+            .answer {
+                padding-left: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Fun Dyeing FAQ</h1>
+        <div class="subtitle">Welcome to the Fun Dyeing Help Center! Here you'll find all the answers you might need.</div>
+
+        <!-- 基础操作 -->
+        <div class="category">
+            <h2 class="category-title">
+                <span class="category-icon">🎮</span>
+                Basic Operations
+            </h2>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How do I start the game?</span>
+                </div>
+                <div class="answer">
+                    <p>It's very simple!</p>
+                    <ol>
+                        <li>Open the Fun Dyeing app</li>
+                        <li>Choose a pattern you like</li>
+                        <li>Click the color buttons to select your desired color</li>
+                        <li>Click on areas of the pattern to dye them</li>
+                        <li>When finished, save or share your artwork</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How do I choose colors?</span>
+                </div>
+                <div class="answer">
+                    <p>The game offers multiple ways to select colors:</p>
+                    <ul>
+                        <li><strong>Preset Colors</strong>: Directly click the color buttons on screen</li>
+                        <li><strong>Color Palette</strong>: Click the palette icon to freely choose any color</li>
+                        <li><strong>RGB Adjustment</strong>: Precisely adjust red, green, and blue values</li>
+                        <li><strong>Color Picker</strong>: Sample colors from existing areas</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How do I save my artwork?</span>
+                </div>
+                <div class="answer">
+                    <ol>
+                        <li>Complete your creation</li>
+                        <li>Click the "Save" button (💾 icon) in the top right corner</li>
+                        <li>First-time save requires granting storage permission</li>
+                        <li>Your artwork will be saved to your device's photo gallery</li>
+                    </ol>
+                    <div class="tip-box">
+                        <strong>💡 Tip:</strong> Saved images are in high-definition PNG format, ready to share or print!
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How do I share my artwork?</span>
+                </div>
+                <div class="answer">
+                    <p>You can share in the following ways:</p>
+                    <ol>
+                        <li>Click the "Share" button (📤 icon)</li>
+                        <li>Choose a sharing platform (WeChat, QQ, Instagram, etc.)</li>
+                        <li>Or save to gallery first, then share through other apps</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="category">
+            <h2 class="category-title">
+                <span class="category-icon">✨</span>
+                Features
+            </h2>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How do I use the undo function?</span>
+                </div>
+                <div class="answer">
+                    <ul>
+                        <li>Click the "Undo" button (↶ icon) in the top left to undo the last action</li>
+                        <li>Click the "Redo" button (↷ icon) to restore an undone action</li>
+                        <li>Supports up to 20 undo steps</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>What is the "Fill" function?</span>
+                </div>
+                <div class="answer">
+                    <p>The fill function can instantly fill adjacent areas of the same color:</p>
+                    <ol>
+                        <li>Select the "Fill" tool (🪣 icon)</li>
+                        <li>Choose your desired color</li>
+                        <li>Click on the target area</li>
+                        <li>The area will automatically fill with the selected color</li>
+                    </ol>
+                    <div class="tip-box">
+                        <strong>💡 Tip:</strong> Use the fill tool to quickly complete large area dyeing!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Common Questions -->
+        <div class="category">
+            <h2 class="category-title">
+                <span class="category-icon">❓</span>
+                Common Questions
+            </h2>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Does the game require internet connection?</span>
+                </div>
+                <div class="answer">
+                    <p><strong>No!</strong> Fun Dyeing is a completely offline game.</p>
+                    <ul>
+                        <li>All features can be used offline</li>
+                        <li>Your artwork is saved on your local device</li>
+                        <li>Only ad display requires network connection</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Is the game free?</span>
+                </div>
+                <div class="answer">
+                    <p><strong>Yes, completely free!</strong></p>
+                    <ul>
+                        <li>All features can be used for free</li>
+                        <li>All patterns can be unlocked for free</li>
+                        <li>Support us by watching ads to continue development</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Why are ads displayed?</span>
+                </div>
+                <div class="answer">
+                    <p>Ad revenue helps us:</p>
+                    <ul>
+                        <li>Keep the game free to play</li>
+                        <li>Continue developing new features and patterns</li>
+                        <li>Provide better user experience</li>
+                    </ul>
+                    <div class="tip-box">
+                        <strong>💡 Note:</strong> We strive to ensure ads don't excessively interfere with your gaming experience.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Will my artwork be lost?</span>
+                </div>
+                <div class="answer">
+                    <p>Artwork security guarantee:</p>
+                    <ul>
+                        <li><strong>Saved artwork</strong>: Stored in your device gallery, will not be lost</li>
+                        <li><strong>Unsaved artwork</strong>: Remember to save before exiting the game</li>
+                        <li><strong>Uninstalling the game</strong>: Artwork saved to gallery is unaffected</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <strong>⚠️ Important:</strong> We recommend saving your favorite artwork promptly to avoid accidental loss!
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How much storage space does the game use?</span>
+                </div>
+                <div class="answer">
+                    <ul>
+                        <li>App size: Approximately 30-50 MB</li>
+                        <li>Each artwork: About 1-3 MB (depending on pattern complexity)</li>
+                        <li>Recommend keeping at least 100 MB of available space</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>What devices are supported?</span>
+                </div>
+                <div class="answer">
+                    <p>Fun Dyeing supports:</p>
+                    <ul>
+                        <li><strong>Android</strong>: Android 5.0 and above</li>
+                        <li><strong>iOS</strong>: iOS 11.0 and above</li>
+                        <li>Recommended screen size: 5 inches and above</li>
+                        <li>Recommended landscape orientation for best experience</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Troubleshooting -->
+        <div class="category">
+            <h2 class="category-title">
+                <span class="category-icon">🔧</span>
+                Troubleshooting
+            </h2>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>What should I do if the game crashes or force closes?</span>
+                </div>
+                <div class="answer">
+                    <p>Please try the following solutions:</p>
+                    <ol>
+                        <li><strong>Restart the app</strong>: Completely close the game and reopen it</li>
+                        <li><strong>Free up memory</strong>: Close other memory-consuming apps</li>
+                        <li><strong>Check for updates</strong>: Ensure you're using the latest version</li>
+                        <li><strong>Restart device</strong>: Restart your phone or tablet</li>
+                        <li><strong>Reinstall</strong>: Uninstall and reinstall the game</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Can't save images to gallery?</span>
+                </div>
+                <div class="answer">
+                    <p>Possible causes and solutions:</p>
+                    <ol>
+                        <li><strong>Permission issue</strong>: Go to Settings → App Permissions → Allow storage permissions</li>
+                        <li><strong>Insufficient storage space</strong>: Clear device storage space</li>
+                        <li><strong>Gallery app issue</strong>: Check if system gallery is working properly</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>What should I do if the game is lagging?</span>
+                </div>
+                <div class="answer">
+                    <p>Ways to improve performance:</p>
+                    <ul>
+                        <li>Close other background apps</li>
+                        <li>Lower device brightness</li>
+                        <li>Ensure device is not overheating</li>
+                        <li>Lower graphics quality in game settings (if available)</li>
+                        <li>Update to the latest system version</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Colors not displaying correctly?</span>
+                </div>
+                <div class="answer">
+                    <ol>
+                        <li>Check device screen settings (color mode, eye protection mode, etc.)</li>
+                        <li>Turn off blue light filter or night mode</li>
+                        <li>Adjust screen brightness to appropriate level</li>
+                        <li>Try restarting the game</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Touch not responding or delayed?</span>
+                </div>
+                <div class="answer">
+                    <p>Possible solutions:</p>
+                    <ul>
+                        <li>Clean the screen, remove screen protector</li>
+                        <li>Ensure fingers are dry</li>
+                        <li>Close other resource-intensive apps</li>
+                        <li>Check if glove mode is enabled</li>
+                        <li>Try restarting the device</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Privacy & Security -->
+        <div class="category">
+            <h2 class="category-title">
+                <span class="category-icon">🔒</span>
+                Privacy & Security
+            </h2>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Does the game collect my personal information?</span>
+                </div>
+                <div class="answer">
+                    <p><strong>No.</strong> We highly value your privacy:</p>
+                    <ul>
+                        <li>We don't collect names, phone numbers, emails, or other personal information</li>
+                        <li>We don't access your contacts</li>
+                        <li>We don't track your location</li>
+                        <li>All artwork is stored only on your local device</li>
+                    </ul>
+                    <div class="highlight-box">
+                        For detailed information, please check our <strong>Privacy Policy</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>What permissions does the game require?</span>
+                </div>
+                <div class="answer">
+                    <p>We only request necessary permissions:</p>
+                    <ul>
+                        <li><strong>Storage permission</strong>: To save artwork to gallery</li>
+                        <li><strong>Network permission</strong>: To load advertisements</li>
+                    </ul>
+                    <p>We will not abuse these permissions.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>Is it safe for children to use this game?</span>
+                </div>
+                <div class="answer">
+                    <p><strong>Yes, completely safe!</strong></p>
+                    <ul>
+                        <li>Content suitable for all ages</li>
+                        <li>No violence or inappropriate content</li>
+                        <li>No social features, no communication with strangers</li>
+                        <li>Advertisements meet child-friendly standards</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feedback & Support -->
+        <div class="category">
+            <h2 class="category-title">
+                <span class="category-icon">💬</span>
+                Feedback & Support
+            </h2>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How do I report bugs or issues?</span>
+                </div>
+                <div class="answer">
+                    <p>We value every feedback:</p>
+                    <ol>
+                        <li>Open the game settings menu</li>
+                        <li>Find the "Feedback" option</li>
+                        <li>Describe the problem you encountered</li>
+                        <li>If possible, attach screenshots</li>
+                    </ol>
+                    <div class="tip-box">
+                        <strong>💡 Tip:</strong> Providing detailed problem descriptions helps us solve issues faster!
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How do I suggest new features?</span>
+                </div>
+                <div class="answer">
+                    <p>We welcome your creative ideas:</p>
+                    <ul>
+                        <li>Tell us through the in-game feedback feature</li>
+                        <li>Explain the new features you'd like to see</li>
+                        <li>Describe why this feature would be useful</li>
+                    </ul>
+                    <p>We seriously consider every suggestion!</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How often is the game updated?</span>
+                </div>
+                <div class="answer">
+                    <p>Our update schedule:</p>
+                    <ul>
+                        <li><strong>Bug fixes</strong>: Updated as soon as possible after discovery</li>
+                        <li><strong>New patterns</strong>: New content added monthly</li>
+                        <li><strong>New features</strong>: Regularly added based on user feedback</li>
+                        <li><strong>Holiday themes</strong>: Special content released for holidays</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">
+                    <span class="q-icon">Q:</span>
+                    <span>How do I rate the game?</span>
+                </div>
+                <div class="answer">
+                    <p>Your review is important to us:</p>
+                    <ol>
+                        <li>Go to the app store (Google Play / App Store)</li>
+                        <li>Find Fun Dyeing</li>
+                        <li>Click rate and review</li>
+                        <li>Share your experience</li>
+                    </ol>
+                    <div class="highlight-box">
+                        <strong>🌟 Thank you for your support!</strong> Every five-star review motivates us to keep improving!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Us -->
+        <div class="footer">
+            <p>© 2025 Fun Dyeing. All rights reserved.</p>
+            <p>This FAQ was last updated on: December 24, 2025</p>
+        </div>
+    </div>
+</body>
+</html>
